@@ -20,7 +20,7 @@ export const portfolio = {
   email: "", // Add your real email to enable the contact link.
   avatar: "/images/profile.png",
   introduction:
-    "Add a short introduction here — who you are, what you do, and the kind of work you want to put into the world.",
+    "I'm Dave Cayabyab, a BS Information Technology student majoring in Web Technology at the University of the Cordilleras. I focus on frontend development with React, TypeScript, and Tailwind CSS, and enjoy building responsive, user-friendly websites. Through academic and client projects, I've gained hands-on experience improving interfaces, testing functionality, and collaborating on web solutions.",
   approach:
     "Share your approach to a project, the details you care about, and what a collaboration with you looks like.",
 };
