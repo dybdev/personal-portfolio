@@ -137,9 +137,6 @@ export default function Home() {
                 <p>{portfolio.introduction}</p>
                 <p>{portfolio.approach}</p>
               </div>
-              <p className="mt-5 text-xs text-foreground/70">
-                Profile copy · placeholder
-              </p>
             </Reveal>
             <Reveal delay={0.48}>
               <div className="mt-12 border-t border-foreground/15 pt-6">
