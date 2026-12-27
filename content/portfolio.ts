@@ -22,7 +22,7 @@ export const portfolio = {
   introduction:
     "I'm Dave Cayabyab, a BS Information Technology student majoring in Web Technology at the University of the Cordilleras. I focus on frontend development with React, TypeScript, and Tailwind CSS, and enjoy building responsive, user-friendly websites. Through academic and client projects, I've gained hands-on experience improving interfaces, testing functionality, and collaborating on web solutions.",
   approach:
-    "Share your approach to a project, the details you care about, and what a collaboration with you looks like.",
+    "I start by understanding the goal, the people using the product, and the problem we're trying to solve. From there, I break the work into clear steps and focus on building responsive, easy-to-use experiences with clean, maintainable code. I pay close attention to layout, typography, consistency, performance, and the small interactions that make a website feel polished. I value clear communication, sharing progress early, and being open to feedback so we can make thoughtful improvements together.",
 };
 
 // Add your real profile URLs to activate these footer links.
